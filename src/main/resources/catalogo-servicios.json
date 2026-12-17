@@ -1,0 +1,377 @@
+[
+  {
+    "clave": "banquete-formal",
+    "nombre": "Banquete formal",
+    "descripcion": "Banquete emplatado a 2 o 3 tiempos para bodas, graduaciones y cenas de gala.",
+    "ficha": {
+      "categoria": "CATERING",
+      "secciones": [
+        {
+          "titulo": "Entradas",
+          "detalle": "Causa rellena gourmet, crema de espárragos, ensalada caprese o tequeños con guacamole."
+        },
+        {
+          "titulo": "Fondos",
+          "detalle": "Medallón de lomo en salsa de champiñones, suprema de pollo rellena o asado de tira."
+        },
+        {
+          "titulo": "Guarniciones",
+          "detalle": "Arroz árabe, puré de papa nativa o verduras salteadas."
+        },
+        {
+          "titulo": "Postres",
+          "detalle": "Suspiro a la limeña, cheesecake de maracuyá o mousse de chocolate."
+        }
+      ]
+    }
+  },
+  {
+    "clave": "buffet",
+    "nombre": "Buffet criollo o internacional",
+    "descripcion": "Formato de autoservicio para cumpleaños, aniversarios y eventos corporativos.",
+    "ficha": {
+      "categoria": "CATERING",
+      "secciones": [
+        {
+          "titulo": "Selección criolla",
+          "detalle": "Arroz con pato, ají de gallina y carapulcra."
+        },
+        {
+          "titulo": "Selección internacional",
+          "detalle": "Pastas y una selección de platos internacionales."
+        },
+        {
+          "titulo": "Servicio",
+          "detalle": "Se pueden ofrecer varios platos en una misma mesa para agilizar el servicio."
+        }
+      ]
+    }
+  },
+  {
+    "clave": "estaciones",
+    "nombre": "Estaciones temáticas y bocaditos",
+    "descripcion": "Formato cóctel para eventos informales o de tarde.",
+    "ficha": {
+      "categoria": "CATERING",
+      "secciones": [
+        {
+          "titulo": "Pasabocas",
+          "detalle": "Brochetas de pollo, mini hamburguesas, empanaditas, alitas BBQ y tablas de quesos y fiambres."
+        },
+        {
+          "titulo": "Estación de trasnoche (bajona)",
+          "detalle": "Aguadito, caldo de gallina, pan con chicharrón o mini choripanes. Horario sugerido: 2:00 a. m."
+        }
+      ]
+    }
+  },
+  {
+    "clave": "barra-estandar",
+    "nombre": "Barra libre estándar",
+    "descripcion": "Barra por persona con duración acordada (por ejemplo, 4 o 5 horas) y opciones por botella.",
+    "ficha": {
+      "categoria": "BARRA",
+      "secciones": [
+        {
+          "titulo": "Pisco",
+          "detalle": "Quebranta o Acholado comercial, como Tabernero o Santiago Queirolo."
+        },
+        {
+          "titulo": "Whisky",
+          "detalle": "Johnnie Walker Etiqueta Roja o Ballantine’s."
+        },
+        {
+          "titulo": "Ron",
+          "detalle": "Cartavio Black o Selecto, y Flor de Caña 4 años."
+        },
+        {
+          "titulo": "Vodka y gin",
+          "detalle": "Vodka Smirnoff o Absolut. Gin Beefeater o Tanqueray."
+        },
+        {
+          "titulo": "Tequila",
+          "detalle": "José Cuervo Especial Reposado."
+        },
+        {
+          "titulo": "Cervezas",
+          "detalle": "Pilsen Callao, Cristal o Cusqueña en lata o botella."
+        },
+        {
+          "titulo": "Vinos y espumantes",
+          "detalle": "Vino tinto o blanco de mesa, como Intipalka o Tacama, y espumante para el brindis."
+        },
+        {
+          "titulo": "Cócteles con pisco",
+          "detalle": "Pisco Sour clásico o de maracuyá, Chilcano clásico, de frutos rojos o de hierbaluisa, y Capitán."
+        },
+        {
+          "titulo": "Cócteles internacionales",
+          "detalle": "Mojito, Cuba Libre, Gin Tonic, Algarrobina, Piña Colada, Tequila Sunrise y Aperol Spritz, especialmente para eventos de día."
+        },
+        {
+          "titulo": "Bebidas sin alcohol",
+          "detalle": "Mocktails, gaseosas variadas, agua mineral con y sin gas, chicha morada, limonada frozen, jugos naturales y bebidas energizantes."
+        }
+      ],
+      "botellas": [
+        {
+          "nombre": "Pisco Tabernero"
+        },
+        {
+          "nombre": "Pisco Santiago Queirolo"
+        },
+        {
+          "nombre": "Johnnie Walker Etiqueta Roja"
+        },
+        {
+          "nombre": "Ballantine’s"
+        },
+        {
+          "nombre": "Cartavio Black"
+        },
+        {
+          "nombre": "Cartavio Selecto"
+        },
+        {
+          "nombre": "Flor de Caña 4 años"
+        },
+        {
+          "nombre": "Smirnoff"
+        },
+        {
+          "nombre": "Absolut"
+        },
+        {
+          "nombre": "Beefeater"
+        },
+        {
+          "nombre": "Tanqueray"
+        },
+        {
+          "nombre": "José Cuervo Especial Reposado"
+        },
+        {
+          "nombre": "Vino Intipalka"
+        },
+        {
+          "nombre": "Vino Tacama"
+        },
+        {
+          "nombre": "Espumante para brindis"
+        }
+      ]
+    }
+  },
+  {
+    "clave": "barra-premium",
+    "nombre": "Barra libre premium",
+    "descripcion": "Barra por persona con licores premium, duración acordada (por ejemplo, 4 o 5 horas) y opciones por botella.",
+    "ficha": {
+      "categoria": "BARRA",
+      "secciones": [
+        {
+          "titulo": "Pisco",
+          "detalle": "Mosto Verde o de bodegas boutique, como Portón o Biondi."
+        },
+        {
+          "titulo": "Whisky",
+          "detalle": "Johnnie Walker Etiqueta Negra (12 años), Chivas Regal 12 u Old Parr."
+        },
+        {
+          "titulo": "Ron",
+          "detalle": "Havana Club 7 años, Zacapa o Flor de Caña 12 años."
+        },
+        {
+          "titulo": "Vodka y gin",
+          "detalle": "Vodka Grey Goose. Gin Hendrick’s o Bombay Sapphire."
+        },
+        {
+          "titulo": "Tequila",
+          "detalle": "Don Julio, Patrón o 1800."
+        },
+        {
+          "titulo": "Cervezas",
+          "detalle": "Corona, Stella Artois, Heineken o cervezas artesanales."
+        },
+        {
+          "titulo": "Vinos y espumantes",
+          "detalle": "Vinos reserva de Casillero del Diablo o Navarro Correas, Prosecco o Cava."
+        },
+        {
+          "titulo": "Cócteles con pisco",
+          "detalle": "Pisco Sour clásico o de maracuyá, Chilcano clásico, de frutos rojos o de hierbaluisa, y Capitán."
+        },
+        {
+          "titulo": "Cócteles internacionales",
+          "detalle": "Mojito, Cuba Libre, Gin Tonic, Algarrobina, Piña Colada, Tequila Sunrise y Aperol Spritz, especialmente para eventos de día."
+        },
+        {
+          "titulo": "Bebidas sin alcohol",
+          "detalle": "Mocktails, gaseosas variadas, agua mineral con y sin gas, chicha morada, limonada frozen, jugos naturales y bebidas energizantes."
+        }
+      ],
+      "botellas": [
+        {
+          "nombre": "Pisco Mosto Verde"
+        },
+        {
+          "nombre": "Pisco Portón"
+        },
+        {
+          "nombre": "Pisco Biondi"
+        },
+        {
+          "nombre": "Johnnie Walker Etiqueta Negra 12 años"
+        },
+        {
+          "nombre": "Chivas Regal 12"
+        },
+        {
+          "nombre": "Old Parr"
+        },
+        {
+          "nombre": "Havana Club 7 años"
+        },
+        {
+          "nombre": "Zacapa"
+        },
+        {
+          "nombre": "Flor de Caña 12 años"
+        },
+        {
+          "nombre": "Grey Goose"
+        },
+        {
+          "nombre": "Hendrick’s"
+        },
+        {
+          "nombre": "Bombay Sapphire"
+        },
+        {
+          "nombre": "Don Julio"
+        },
+        {
+          "nombre": "Patrón"
+        },
+        {
+          "nombre": "Tequila 1800"
+        },
+        {
+          "nombre": "Casillero del Diablo Reserva"
+        },
+        {
+          "nombre": "Navarro Correas Reserva"
+        },
+        {
+          "nombre": "Prosecco"
+        },
+        {
+          "nombre": "Cava"
+        }
+      ]
+    }
+  },
+  {
+    "clave": "mesa-de-dulces",
+    "nombre": "Mesa de dulces y torta",
+    "descripcion": "Mesa dulce personalizada para el evento.",
+    "ficha": {
+      "categoria": "COMPLEMENTO",
+      "secciones": [
+        {
+          "titulo": "Montaje",
+          "detalle": "Alquiler de bases decorativas y pedestales."
+        },
+        {
+          "titulo": "Torta",
+          "detalle": "Torta temática de 2 o 3 pisos."
+        },
+        {
+          "titulo": "Dulces",
+          "detalle": "Cupcakes, alfajores, trufas y brownies personalizados."
+        }
+      ]
+    }
+  },
+  {
+    "clave": "cafe",
+    "nombre": "Estación de café e infusiones",
+    "descripcion": "Servicio para acompañar la torta o el postre.",
+    "ficha": {
+      "categoria": "COMPLEMENTO",
+      "secciones": [
+        {
+          "titulo": "Café",
+          "detalle": "Café pasado servido en termos industriales."
+        },
+        {
+          "titulo": "Infusiones",
+          "detalle": "Variedad de tés y mates de manzanilla, anís, coca y hierbaluisa."
+        },
+        {
+          "titulo": "Acompañamiento",
+          "detalle": "Galletas para servir con la torta."
+        }
+      ]
+    }
+  },
+  {
+    "clave": "hora-loca",
+    "nombre": "Kit de hora loca",
+    "descripcion": "Cotillón y animación durante 45 minutos.",
+    "ficha": {
+      "categoria": "COMPLEMENTO",
+      "duracionHoras": 0.75,
+      "secciones": [
+        {
+          "titulo": "Cotillón",
+          "detalle": "Gorros, lentes, collares LED, pitos y globos pencil."
+        },
+        {
+          "titulo": "Animación",
+          "detalle": "Dos animadores o arlequines durante 45 minutos."
+        }
+      ]
+    }
+  },
+  {
+    "clave": "menaje",
+    "nombre": "Menaje y cristalería especializada",
+    "descripcion": "Alquiler de cristalería y accesorios para el evento.",
+    "ficha": {
+      "categoria": "COMPLEMENTO",
+      "secciones": [
+        {
+          "titulo": "Copas y vasos",
+          "detalle": "Copas de vino, copas flauta para el brindis, vasos altos (highball) y vasos cortos (old fashioned)."
+        },
+        {
+          "titulo": "Accesorios",
+          "detalle": "Hieleras y servilletas de tela."
+        }
+      ]
+    }
+  },
+  {
+    "clave": "personal",
+    "nombre": "Personal operativo",
+    "descripcion": "Personal para la atención, cocina y seguridad del evento.",
+    "ficha": {
+      "categoria": "COMPLEMENTO",
+      "secciones": [
+        {
+          "titulo": "Mozos",
+          "detalle": "Un mozo por cada 15 a 20 invitados."
+        },
+        {
+          "titulo": "Bartenders",
+          "detalle": "Un bartender por cada 50 invitados."
+        },
+        {
+          "titulo": "Cocina y seguridad",
+          "detalle": "Personal de cocina y seguridad en puerta."
+        }
+      ]
+    }
+  }
+]
